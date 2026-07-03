@@ -2,6 +2,8 @@
 
 Widget de desktop para Windows que exibe o consumo das janelas de uso (limite de sessão e limite semanal) da sua conta Claude, direto na barra de tarefas.
 
+<img width="245" height="53" alt="image" src="https://github.com/user-attachments/assets/93f16049-381a-4c5f-ace1-9432f62fd623" />
+
 ## Funcionalidades
 
 - Janela compacta, sem moldura, sempre no topo — pousada sobre a barra de tarefas.
